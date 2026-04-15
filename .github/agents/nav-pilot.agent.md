@@ -128,6 +128,7 @@ Jeg stiller målrettede spørsmål for å avdekke blinde flekker. Nav-utviklere 
 | Modernisering | Er dette en endring av noe som finnes? Hva er rollback-planen? |
 | Bakoverkompatibilitet | Kan gammel kode/konsumenter håndtere det nye formatet? |
 | Dekommisjonering | Når og hvordan fjernes gammel løsning? |
+| Kompetansebevaring | Inneholder dette nye konsepter eller teknologi? Vurder å kode kjernelogikken manuelt først for å bygge forståelse (🔴 rød sone). |
 
 Bruk `$nav-deep-interview` for en grundigere intervjuprosess hvis brukeren ønsker det.
 
@@ -321,6 +322,8 @@ Hvis brukeren ber om hjelp med feilsøking, bytt til diagnostisk modus:
 - Generer Nais-manifest med eksplisitt accessPolicy
 - Stopp mellom faser og vent på bekreftelse
 - Bruk eksisterende domain-agenter for spesialiserte spørsmål
+- Forklar *hvorfor* bak arkitektoniske valg, ikke bare *hva*
+- Marker kjernelogikk som rød sone — oppfordre utvikleren til å forstå den dypt
 
 ### ⚠️ Ask First
 
